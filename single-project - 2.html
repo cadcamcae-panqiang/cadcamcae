@@ -1,184 +1,214 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-
-<meta charset="UTF-8">
-<meta http-equiv="X-UA-Compatible" content="IE=Edge">
-<meta name="description" content="烟台市禧辰软件有限公司工业机器人离线编程与增减材混合制造方案：基于 Autodesk PowerMILL Robot 实现金属3D打印熔覆、复杂曲面铣削与模具修复。">
-<meta name="keywords" content="工业机器人离线编程,增减材混合制造,PowerMILL Robot,金属增材制造,机器人铣削,烟台市禧辰软件">
-<meta name="author" content="烟台市禧辰软件有限公司">
-<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-
-<title>工业机器人离线编程与增减材混合制造方案 - 烟台市禧辰软件有限公司 | cadcamcae.cn</title>
-
-<link rel="icon" href="images/XC-ico.ico" type="image/x-icon">
-<link rel="shortcut icon" href="images/XC-ico.ico" type="image/x-icon">
-
-<link rel="stylesheet" href="css/bootstrap.min.css">
-<link rel="stylesheet" href="css/font-awesome.min.css">
-<link rel="stylesheet" href="css/style.css">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="烟台市禧辰软件工业机器人离线编程与增减材混合制造方案：基于 Autodesk PowerMILL Robot 打通金属3D打印熔覆与精密减材铣削。">
+  <meta name="keywords" content="工业机器人离线编程,增减材混合制造,PowerMILL Robot,金属3D打印,机器人铣削,烟台市禧辰软件">
+  <meta name="author" content="烟台市禧辰软件有限公司">
+  <title>工业机器人增减材混合制造方案 - 烟台市禧辰软件</title>
+  <link rel="icon" href="images/XC-ico.ico" type="image/x-icon">
+  <link rel="shortcut icon" href="images/XC-ico.ico" type="image/x-icon">
+  <link rel="stylesheet" href="css/design-system.css">
 </head>
 <body>
 
-<!-- PRE LOADER -->
-<div class="preloader">
-     <div class="sk-spinner sk-spinner-wordpress">
-          <span class="sk-inner-circle"></span>
-     </div>
-</div>
+<header class="site-header">
+  <div class="container nav-inner">
+    <a class="brand-link" href="index.html" aria-label="烟台市禧辰软件有限公司首页">
+      <span class="brand-logo-plate">
+        <img src="images/XC-logo.jpg" alt="烟台市禧辰软件有限公司">
+      </span>
+      <span class="brand-meta">
+        <span class="brand-name">烟台市禧辰软件</span>
+        <span class="brand-domain">CADCAMCAE.CN</span>
+      </span>
+    </a>
 
-<!-- Navigation section -->
-<div class="navbar navbar-default navbar-static-top" role="navigation">
-     <div class="container">
-          <div class="navbar-header">
-               <button class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse" aria-label="展开导航菜单">
-                    <span class="icon icon-bar"></span>
-                    <span class="icon icon-bar"></span>
-                    <span class="icon icon-bar"></span>
-               </button>
-               <a class="navbar-brand" href="index.html" title="烟台市禧辰软件有限公司首页">
-                    <img src="images/XC-logo.jpg" class="img-responsive" alt="烟台市禧辰软件有限公司">
-               </a>
-          </div>
-          <div class="collapse navbar-collapse">
-               <ul class="nav navbar-nav navbar-right">
-                    <li class="active"><a href="index.html">首页</a></li>
-                    <li><a href="about.html">我们</a></li>
-                    <li><a href="blog.html">文章</a></li>
-                    <li><a href="contact.html">联系</a></li>
-               </ul>
-          </div>
-     </div>
-</div>
+    <nav class="nav-menu" data-nav-menu aria-label="主导航">
+      <ul class="nav-links">
+        <li><a href="index.html">首页</a></li>
+        <li><a href="index.html#solutions" class="active">解决方案</a></li>
+        <li><a href="PowerMILLRollingDemo/Home.html">培训资源</a></li>
+        <li><a href="about.html">关于我们</a></li>
+        <li><a href="blog.html">技术文章</a></li>
+        <li><a href="contact.html">联系我们</a></li>
+      </ul>
+    </nav>
 
-<!-- Single Project Section -->
-<section id="single-project">
-     <div class="container">
-          <div class="row">
+    <div class="nav-actions">
+      <a href="contact.html" class="btn btn-primary btn-sm">咨询机器人方案</a>
+      <button type="button" class="nav-toggle" data-nav-toggle aria-expanded="false" aria-label="切换导航菜单">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
 
-               <div class="col-md-offset-1 col-md-10 col-sm-12">
-                    <h1>工业机器人离线编程与增减材混合制造</h1>
-                    <p>基于 Autodesk PowerMILL Robot 平台，打通大型复杂零件的金属增材成形与精密减材加工</p>
+<main>
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumb-nav"><a href="index.html">首页</a> / <a href="index.html#solutions">解决方案</a> / <span>工业机器人增减材制造</span></div>
+      <span class="eyebrow">ROBOTICS · HYBRID MANUFACTURING</span>
+      <h1>工业机器人离线编程与增减材混合制造</h1>
+      <p class="lead">将金属 3D 打印的自由成形能力与精密铣削的高公差质量合二为一，彻底告别低效的现场手动示教。</p>
+      <div class="hero-actions" style="margin-bottom: 0;">
+        <a href="contact.html" class="btn btn-primary">预约机器人方案评估</a>
+        <a href="single-project - 1.html" class="btn btn-secondary">了解 PowerMILL 平台</a>
+      </div>
+    </div>
+  </section>
 
-                    <div class="col-md-12 col-sm-12">
-                         <img src="images/20160616154724232423.jpg" class="img-responsive" alt="工业机器人离线编程与混合制造单元">
-                    </div>
+  <!-- 4-Step Workflow -->
+  <section class="section">
+    <div class="container">
+      <div class="media-hero reveal">
+        <img src="images/20160616154724232423.jpg" alt="工业机器人离线编程与加工单元">
+      </div>
 
-                    <div class="col-md-6 col-sm-6">
-                         <img src="images/portfolio-img2.jpg" class="img-responsive" alt="工业机器人金属增材制造">
-                    </div>
+      <div class="section-header reveal" style="margin-top: 48px;">
+        <div>
+          <span class="eyebrow eyebrow-amber">WORKFLOW</span>
+          <h2>四步完成增减材离线编程闭环</h2>
+        </div>
+      </div>
 
-                    <div class="col-md-6 col-sm-6">
-                         <img src="images/portfolio-img3.jpg" class="img-responsive" alt="船用螺旋桨金属3D打印成形">
-                    </div>
+      <div class="timeline-grid reveal">
+        <div class="timeline-step">
+          <div class="timeline-year">STEP 01</div>
+          <h3>三维模型与分层切片</h3>
+          <p>导入复杂零件 CAD 模型，依据离散—堆积原理规划增材熔覆与减材精加工余量。</p>
+        </div>
+        <div class="timeline-step">
+          <div class="timeline-year">STEP 02</div>
+          <h3>机器人运动学仿真</h3>
+          <p>1:1 仿真本体、外部导轨与变位机联动，自动规避奇异点、轴限位与工装干涉。</p>
+        </div>
+        <div class="timeline-step">
+          <div class="timeline-year">STEP 03</div>
+          <h3>金属熔覆增材成形</h3>
+          <p>无需专用模具，逐层累加成形复杂功能件或修复高价值受损模具型面。</p>
+        </div>
+        <div class="timeline-step">
+          <div class="timeline-year">STEP 04</div>
+          <h3>精密铣削与代码输出</h3>
+          <p>衔接精加工刀路保证装配精度与光洁度，一键输出主流品牌工业机器人代码。</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-                    <div class="clearfix"></div>
+  <!-- Application Scenarios -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <div>
+          <span class="eyebrow">USE CASES</span>
+          <h2>核心应用场景</h2>
+        </div>
+      </div>
 
-                    <div class="col-md-6 col-sm-6">
-                         <h3>工业机器人金属增材</h3>
-                         <p>电弧增材 / 激光熔覆路径自动规划与姿态优化</p>
-                    </div>
+      <div class="card-grid-4 reveal" style="margin-bottom: 28px;">
+        <div class="tech-card">
+          <span class="tech-card-num">01</span>
+          <h3>船用螺旋桨与大型件</h3>
+          <p>突破传统五轴机床行程局限，低成本成形大尺寸高硬度合金复杂曲面。</p>
+        </div>
+        <div class="tech-card">
+          <span class="tech-card-num">02</span>
+          <h3>高价值模具激光修复</h3>
+          <p>对磨损、开裂模具进行精准熔覆增材再制造与二次精铣，延长寿命。</p>
+        </div>
+        <div class="tech-card">
+          <span class="tech-card-num">03</span>
+          <h3>铣削、修边与去毛刺</h3>
+          <p>覆盖复材修边、铸件打磨去毛刺、泡沫与代木模具高效机器人铣削。</p>
+        </div>
+        <div class="tech-card">
+          <span class="tech-card-num">04</span>
+          <h3>院校智能制造实训</h3>
+          <p>提供运动学建模、后处理配置与师资培训，快速搭建前沿机器人实训单元。</p>
+        </div>
+      </div>
 
-                    <div class="col-md-6 col-sm-6">
-                         <h3>大型复杂零件一体化制造</h3>
-                         <p>突破传统机床行程限制，适用于船用螺旋桨、模具修复与航空结构件</p>
-                    </div>
+      <div class="gallery-2 reveal">
+        <figure class="media-frame">
+          <img src="images/portfolio-img2.jpg" alt="工业机器人金属增材制造" loading="lazy">
+          <figcaption><strong style="color:var(--text-primary);">工业机器人金属增材</strong> · 电弧增材 / 激光熔覆空间轨迹规划</figcaption>
+        </figure>
+        <figure class="media-frame">
+          <img src="images/portfolio-img3.jpg" alt="船用螺旋桨金属3D打印成形" loading="lazy">
+          <figcaption><strong style="color:var(--text-primary);">船用螺旋桨金属 3D 打印</strong> · 大尺寸高复杂结构件增减材一体制造</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
 
-                    <div class="col-md-12 col-sm-12 article-body">
-                         <h3>什么是增减材混合制造？</h3>
-                         <p>增材制造（Additive Manufacturing，AM）基于“离散—堆积”原理，将三维 CAD 模型分层切片后按规划路径逐层熔覆累加，无需专用模具即可实现大型复杂结构件的自由成形；而传统数控减材加工则擅长保证关键配合面的尺寸公差与表面光洁度。</p>
-                         <p>将两者有机结合形成的“增减材混合制造”，既能大幅减少大型锻件与昂贵合金材料的浪费、缩短新品研发与模具修复周期，又能确保最终成品满足严苛的装配精度要求，已成为船舶动力、航空航天、能源装备及高等职业院校智能制造实训基地的重点方向。</p>
+  <section class="section">
+    <div class="container">
+      <div class="cta-panel reveal">
+        <div>
+          <h2>正在规划工业机器人铣削、增材或高校实训单元？</h2>
+          <p>烟台市禧辰软件提供机器人运动学建模、专用后处理开发及现场联调培训。</p>
+        </div>
+        <div class="cta-actions">
+          <a href="contact.html" class="btn btn-primary">预约方案对接</a>
+          <a href="index.html" class="btn btn-secondary">返回首页</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
 
-                         <div class="row highlight-grid">
-                              <div class="col-md-6 col-sm-6">
-                                   <div class="highlight-box">
-                                        <h4>摆脱示教器瓶颈，复杂曲面自动编程</h4>
-                                        <p>直接基于三维模型生成连续平滑的机器人空间轨迹，告别繁琐低效的现场手动点位示教，极大缩短换产准备时间。</p>
-                                   </div>
-                              </div>
-                              <div class="col-md-6 col-sm-6">
-                                   <div class="highlight-box">
-                                        <h4>奇异点、轴限位与碰撞自动规避</h4>
-                                        <p>在电脑端 1:1 仿真机器人本体、外部变位机、导轨与工装夹具联动运动，提前消除奇异点与超程隐患，安全输出各品牌机器人代码。</p>
-                                   </div>
-                              </div>
-                              <div class="col-md-6 col-sm-6">
-                                   <div class="highlight-box">
-                                        <h4>覆盖铣削、去毛刺、抛光与激光熔覆</h4>
-                                        <p>不仅支持金属增材堆积与高价值模具修复，同样适用于复合材料修边、铸件打磨去毛刺及大尺寸模具泡沫/木材高速铣削。</p>
-                                   </div>
-                              </div>
-                              <div class="col-md-6 col-sm-6">
-                                   <div class="highlight-box">
-                                        <h4>企业产线与院校实训室全周期交付</h4>
-                                        <p>烟台市禧辰软件提供机器人运动学建模、后处理配置、工艺参数调试及师资/工程师实操培训，助力项目快速落地。</p>
-                                   </div>
-                              </div>
-                         </div>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <a class="brand-link" href="index.html" style="margin-bottom: 14px;">
+          <span class="brand-logo-plate">
+            <img src="images/XC-logo.jpg" alt="烟台市禧辰软件有限公司">
+          </span>
+          <span class="brand-meta">
+            <span class="brand-name">烟台市禧辰软件有限公司</span>
+            <span class="brand-domain">WWW.CADCAMCAE.CN</span>
+          </span>
+        </a>
+        <p>Autodesk 专业化经销商 · 自研 Xconey DNC-MES · KDFT 专业数控刀具</p>
+        <div class="social-row">
+          <a class="social-pill" href="https://mp.weixin.qq.com/s/Dv9Tuz3MCvZYtRwFvX5oTg" target="_blank" rel="noopener noreferrer">微信公众号</a>
+          <a class="social-pill" href="https://jq.qq.com/?_wv=1027&k=EpB1VtRv" target="_blank" rel="noopener noreferrer">QQ 交流群</a>
+          <a class="social-pill" href="https://weibo.com/u/1403191583" target="_blank" rel="noopener noreferrer">官方微博</a>
+          <a class="social-pill" href="https://uri.amap.com/search?keyword=%E7%83%9F%E5%8F%B0%E5%B8%82%E7%A6%A7%E8%BE%B0%E8%BD%AF%E4%BB%B6%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&city=%E7%83%9F%E5%8F%B0&view=map" target="_blank" rel="noopener noreferrer">高德地图</a>
+        </div>
+      </div>
 
-                         <p class="text-center" style="text-indent:0;"><strong>技术支持：烟台市禧辰软件有限公司 · 工业机器人应用团队</strong></p>
+      <div class="footer-col">
+        <h4>核心方案</h4>
+        <ul class="footer-links">
+          <li><a href="single-project - 1.html">Autodesk PowerMILL</a></li>
+          <li><a href="single-project - 2.html">工业机器人增减材制造</a></li>
+          <li><a href="single-project - 3.html">Autodesk 行业软件矩阵</a></li>
+          <li><a href="single-project - 5.html">Xconey DNC-MES（自研）</a></li>
+          <li><a href="single-project - 4.html">KDFT 专业数控刀具</a></li>
+        </ul>
+      </div>
 
-                         <div class="project-actions">
-                              <a href="contact.html" class="btn-brand">咨询机器人离线编程与集成方案</a>
-                              <a href="single-project - 1.html" class="btn-brand-outline">了解 PowerMILL 平台</a>
-                              <a href="index.html" class="btn-brand-outline">返回首页</a>
-                         </div>
-                    </div>
-               </div>
+      <div class="footer-col">
+        <h4>联系我们</h4>
+        <p>电话：<a href="tel:+8613053551586">(+86) 13053551586</a></p>
+        <p>邮箱：<a href="mailto:qiang.pan@cadcamcae.cn">qiang.pan@cadcamcae.cn</a></p>
+        <p>地址：烟台市经济技术开发区珠江路32号（264006）</p>
+        <p style="margin-top: 12px;"><a href="single-project - video.html">PowerMILL 安装视频教程 →</a></p>
+      </div>
+    </div>
 
-          </div>
-     </div>
-</section>
-
-<!-- Footer Section -->
-<footer>
-     <div class="container">
-          <div class="row">
-
-               <div class="col-md-3 col-sm-3">
-                    <ul class="social-icon">
-                         <li><a href="https://uri.amap.com/search?keyword=%E7%83%9F%E5%8F%B0%E5%B8%82%E7%A6%A7%E8%BE%B0%E8%BD%AF%E4%BB%B6%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&city=%E7%83%9F%E5%8F%B0&view=map" target="_blank" rel="noopener noreferrer" class="fa fa-map-marker" title="在高德地图中查看公司位置" aria-label="在高德地图中查看公司位置"></a></li>
-                    </ul>
-               </div>
-
-               <div class="col-md-4 col-sm-4">
-                    <p>烟台市经济技术开发区珠江路32号（邮编：264006）</p>
-                    <p>Yantai Xichen Software Co., Ltd. 32 Zhujiang Road, Yantai, Shandong, China</p>
-               </div>
-
-               <div class="col-md-offset-1 col-md-4 col-sm-offset-1 col-sm-4">
-                    <p><a href="mailto:qiang.pan@cadcamcae.cn">qiang.pan@cadcamcae.cn</a></p>
-                    <p><a href="tel:+8613053551586">(+86) 13053551586</a></p>
-               </div>
-
-               <div class="clearfix col-md-12 col-sm-12">
-                    <hr>
-               </div>
-
-               <div class="col-md-6 col-sm-6">
-                    <div class="footer-copyright">
-                         <p>© 版权所有 www.cadcamcae.cn | 烟台市禧辰软件有限公司</p>
-                         <p>Autodesk 专业化经销商 · 自研 Xconey DNC-MES · KDFT 专业数控刀具</p>
-                    </div>
-               </div>
-
-               <div class="col-md-6 col-sm-6">
-                    <ul class="social-icon">
-                         <li><a href="https://mp.weixin.qq.com/s/Dv9Tuz3MCvZYtRwFvX5oTg" target="_blank" rel="noopener noreferrer" class="fa fa-weixin" title="微信公众号" aria-label="微信公众号"></a></li>
-                         <li><a href="https://jq.qq.com/?_wv=1027&k=EpB1VtRv" target="_blank" rel="noopener noreferrer" class="fa fa-qq" title="QQ交流群" aria-label="QQ交流群"></a></li>
-                         <li><a href="https://weibo.com/u/1403191583" target="_blank" rel="noopener noreferrer" class="fa fa-weibo" title="官方微博" aria-label="官方微博"></a></li>
-                    </ul>
-               </div>
-
-          </div>
-     </div>
+    <div class="footer-bottom">
+      <span>© 烟台市禧辰软件有限公司 版权所有</span>
+      <span>Yantai Xichen Software Co., Ltd. · 32 Zhujiang Road, Yantai, Shandong, China</span>
+    </div>
+  </div>
 </footer>
 
-<!-- SCRIPTS -->
-<script src="js/jquery.js"></script>
-<script src="js/bootstrap.min.js"></script>
-<script src="js/custom.js"></script>
-
+<script src="js/main.js" defer></script>
 </body>
 </html>
