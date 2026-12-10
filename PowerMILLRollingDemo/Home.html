@@ -1,188 +1,425 @@
-
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
     <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+    <meta name="description" content="烟台市禧辰软件有限公司 Autodesk 制造软件培训课程与教学资源导航，包含 PowerMILL、PowerSHAPE、FeatureCAM、Moldflow、Netfabb 等产品资料与安装视频教程。">
+    <meta name="keywords" content="PowerMILL培训课程,Autodesk教学资源,多轴加工培训,数控编程教程,烟台市禧辰软件">
+    <meta name="author" content="烟台市禧辰软件有限公司">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Notion Inspired Layout</title>
+    <title>培训课程与教学资源导航 - 烟台市禧辰软件有限公司 | cadcamcae.cn</title>
+    <link rel="icon" href="../images/XC-ico.ico" type="image/x-icon">
+    <link rel="shortcut icon" href="../images/XC-ico.ico" type="image/x-icon">
     <style>
+        * {
+            box-sizing: border-box;
+        }
         body {
-            font-family: 'Helvetica Neue', Arial, sans-serif;
+            font-family: 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', 'Helvetica Neue', Arial, sans-serif;
             margin: 0;
-            background-color: #1e1e1e;
-            color: #fff;
+            background-color: #181a1f;
+            color: #f0f2f5;
             display: flex;
+            min-height: 100vh;
         }
         .sidebar {
             width: 280px;
-            background-color: #252526;
-            padding: 20px;
+            background-color: #21242b;
+            padding: 24px 20px;
             height: 100vh;
             position: fixed;
+            top: 0;
+            left: 0;
             overflow-y: auto;
+            border-right: 1px solid #2f343f;
         }
-        .sidebar h2 {
-            font-size: 16px;
-            margin-bottom: 20px;
-            color: #c8c8c8;
-            white-space: nowrap;
+        .logo-link {
+            display: inline-block;
+            background: #ffffff;
+            padding: 6px 10px;
+            border-radius: 6px;
+            margin-bottom: 18px;
         }
         .logo {
-            width: 60px;
-            height: auto;
-            margin-bottom: 20px;
+            height: 38px;
+            width: auto;
+            display: block;
+        }
+        .sidebar h2 {
+            font-size: 14px;
+            font-weight: 600;
+            margin: 18px 0 12px;
+            color: #9aa4b2;
+            letter-spacing: 1px;
         }
         .sidebar ul {
             list-style: none;
             padding: 0;
+            margin: 0;
         }
         .sidebar li {
-            margin-bottom: 15px;
-            white-space: nowrap;
+            margin-bottom: 10px;
         }
         .sidebar a {
             text-decoration: none;
-            color: #adadad;
-            font-size: 12px;
-            transition: color 0.3s, transform 0.3s;
+            color: #cfd6e0;
+            font-size: 13px;
+            line-height: 1.5;
+            display: block;
+            padding: 6px 8px;
+            border-radius: 5px;
+            transition: background-color 0.2s, color 0.2s;
         }
         .sidebar a:hover {
             color: #ffffff;
-            transform: scale(1.05);
+            background-color: #2e3440;
+        }
+        .sidebar .back-home {
+            margin-top: 20px;
+            padding-top: 16px;
+            border-top: 1px solid #2f343f;
+        }
+        .sidebar .back-home a {
+            background-color: #36507a;
+            color: #ffffff;
+            text-align: center;
+            font-weight: 500;
+        }
+        .sidebar .back-home a:hover {
+            background-color: #466699;
         }
         .main-content {
-            margin-left: 300px;
-            padding: 20px;
+            margin-left: 280px;
+            padding: 28px;
             flex-grow: 1;
+            width: calc(100% - 280px);
         }
-        .top-section {
-            padding: 0;
-            margin-bottom: 20px;
-            background-color: #252526;
-            border-radius: 8px;
-            text-align: center;
+        .hero-banner {
+            position: relative;
+            border-radius: 10px;
             overflow: hidden;
+            margin-bottom: 28px;
+            background: #232730;
+            min-height: 220px;
+            display: flex;
+            align-items: flex-end;
         }
-        .top-section img {
+        .hero-banner img {
+            position: absolute;
+            inset: 0;
             width: 100%;
-            height: auto;
+            height: 100%;
             object-fit: cover;
+            opacity: 0.35;
+        }
+        .hero-text {
+            position: relative;
+            z-index: 1;
+            padding: 32px;
+            max-width: 760px;
+        }
+        .hero-text h1 {
+            margin: 0 0 10px;
+            font-size: 28px;
+            font-weight: 600;
+            color: #ffffff;
+        }
+        .hero-text p {
+            margin: 0 0 16px;
+            font-size: 15px;
+            line-height: 1.7;
+            color: #dce3ec;
+        }
+        .hero-actions a {
+            display: inline-block;
+            padding: 9px 18px;
+            margin: 4px 10px 4px 0;
+            border-radius: 20px;
+            font-size: 13px;
+            text-decoration: none;
+            background: #4d638c;
+            color: #ffffff;
+            transition: background 0.2s;
+        }
+        .hero-actions a:hover {
+            background: #617cae;
+        }
+        .hero-actions a.secondary {
+            background: rgba(255, 255, 255, 0.14);
+        }
+        .hero-actions a.secondary:hover {
+            background: rgba(255, 255, 255, 0.24);
+        }
+        .section-heading {
+            font-size: 18px;
+            font-weight: 600;
+            margin: 0 0 16px;
+            color: #e6ebf2;
         }
         .gallery {
             display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 10px;
-            justify-items: center;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 18px;
+            margin-bottom: 32px;
         }
         .gallery-item {
-            background-color: #333;
+            background-color: #232730;
+            border: 1px solid #2f343f;
             border-radius: 8px;
             overflow: hidden;
-            width: 100%;
-            max-width: 350px;
-            transition: transform 0.2s;
-        }
-        .gallery-item:hover {
-            transform: scale(1.05);
-        }
-        .gallery-item img {
-            width: 100%;
-            height: 220px;
-            object-fit: cover;
-        }
-        .description {
-            font-size: 14px;
-            color: #ddd;
-            margin: 10px;
-            text-align: center;
-        }
-        a {
             text-decoration: none;
             color: inherit;
+            display: flex;
+            flex-direction: column;
+            transition: transform 0.2s, border-color 0.2s;
         }
-        a:hover .description {
-            color: #fff;
+        .gallery-item:hover {
+            transform: translateY(-4px);
+            border-color: #5c78a8;
+        }
+        .card-thumb {
+            height: 150px;
+            background: #14161b;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+        .card-thumb.logo-bg {
+            background: #ffffff;
+            padding: 18px;
+        }
+        .card-thumb img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .card-thumb.logo-bg img {
+            object-fit: contain;
+        }
+        .card-body {
+            padding: 16px;
+            flex-grow: 1;
+        }
+        .card-title {
+            font-size: 16px;
+            font-weight: 600;
+            color: #ffffff;
+            margin: 0 0 8px;
+        }
+        .description {
+            font-size: 13px;
+            line-height: 1.6;
+            color: #b5bfce;
+            margin: 0;
+        }
+        .card-tag {
+            display: inline-block;
+            margin-top: 10px;
+            font-size: 12px;
+            color: #8ab4f8;
+        }
+        .page-footer {
+            border-top: 1px solid #2f343f;
+            padding-top: 18px;
+            font-size: 13px;
+            color: #8c96a6;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 12px;
+        }
+        .page-footer a {
+            color: #aab7cc;
+            text-decoration: none;
+        }
+        .page-footer a:hover {
+            color: #ffffff;
+        }
+        @media (max-width: 1100px) {
+            .gallery {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+        @media (max-width: 820px) {
+            body {
+                flex-direction: column;
+            }
+            .sidebar {
+                position: static;
+                width: 100%;
+                height: auto;
+                border-right: none;
+                border-bottom: 1px solid #2f343f;
+            }
+            .main-content {
+                margin-left: 0;
+                width: 100%;
+                padding: 18px;
+            }
+            .gallery {
+                grid-template-columns: 1fr;
+            }
+            .hero-text {
+                padding: 22px;
+            }
+            .hero-text h1 {
+                font-size: 22px;
+            }
         }
     </style>
 </head>
 <body>
-    <div class="sidebar">
-        <img src="../images/XC-logo.jpg" alt="Logo" class="logo">
-        <h2>资源导航</h2>
+    <aside class="sidebar">
+        <a href="../index.html" class="logo-link" title="返回烟台市禧辰软件有限公司首页">
+            <img src="../images/XC-logo.jpg" alt="烟台市禧辰软件有限公司" class="logo">
+        </a>
+
+        <h2>站内教学与专栏</h2>
         <ul>
-
-        <li><a href="#">PowerMILL 用于制造的专业高速加工和 5 轴加工软件</a></li>
-    
-        <li><a href="#">PowerSHAPE 复杂模型制造准备软件</a></li>
-    
-        <li><a href="https://www.autodesk.com.cn/products/powerinspect/subscribe">PowerINSPECT 多设备三维检测软件</a></li>
-    
-        <li><a href="https://www.autodesk.com.cn/products/fusion-360/overview">Fusion360 集成 CAD、CAM 和 CAE 软件</a></li>
-    
-        <li><a href="https://www.autodesk.com.cn/products/featurecam/overview">FeatureCAM 自动化数控编程软件</a></li>
-    
-        <li><a href="https://www.autodesk.com/products/netfabb/overview?plc=F360NFP&term=1-YEAR&support=ADVANCED&quantity=1">NET FABB 增材制造软件</a></li>
-    
-        <li><a href="https://www.autodesk.com.cn/products/moldflow/overview">MOLDFLOW 塑料注塑成型仿真软件</a></li>
-    
-        <li><a href="#">PartMaker 瑞士型精密车床编程软件</a></li>
-    
-        <li><a href="https://www.autodesk.com.cn/products/cfd/subscribe">CFD 计算流体力学仿真软件</a></li>
-    
+            <li><a href="../single-project - video.html">PowerMILL 安装视频教程</a></li>
+            <li><a href="../single-post.html">多轴编程技术专题文章</a></li>
+            <li><a href="../single-post-2.html">技能大赛零件工艺分析</a></li>
+            <li><a href="../single-project - 2.html">工业机器人增减材制造</a></li>
         </ul>
-    </div>
-    <div class="main-content">
-        <div class="top-section">
-            <img src="https://via.placeholder.com/1920x400?text=Top+Section+Image+Full+Width" alt="Top Image Placeholder">
-        </div>
-        <div class="gallery">
 
-        <a href="#" class="gallery-item">
-            <img src="https://via.placeholder.com/300x200?text=PowerMILL" alt="PowerMILL 用于制造的专业高速加工和 5 轴加工软件">
-            <div class="description">PowerMILL 用于制造的专业高速加工和 5 轴加工软件</div>
-        </a>
-    
-        <a href="#" class="gallery-item">
-            <img src="https://via.placeholder.com/300x200?text=PowerSHAPE" alt="PowerSHAPE 复杂模型制造准备软件">
-            <div class="description">PowerSHAPE 复杂模型制造准备软件</div>
-        </a>
-    
-        <a href="https://www.autodesk.com.cn/products/powerinspect/subscribe" class="gallery-item">
-            <img src="https://via.placeholder.com/300x200?text=PowerINSPECT" alt="PowerINSPECT 多设备三维检测软件">
-            <div class="description">PowerINSPECT 多设备三维检测软件</div>
-        </a>
-    
-        <a href="https://www.autodesk.com.cn/products/fusion-360/overview" class="gallery-item">
-            <img src="https://via.placeholder.com/300x200?text=Fusion360" alt="Fusion360 集成 CAD、CAM 和 CAE 软件">
-            <div class="description">Fusion360 集成 CAD、CAM 和 CAE 软件</div>
-        </a>
-    
-        <a href="https://www.autodesk.com.cn/products/featurecam/overview" class="gallery-item">
-            <img src="https://via.placeholder.com/300x200?text=FeatureCAM" alt="FeatureCAM 自动化数控编程软件">
-            <div class="description">FeatureCAM 自动化数控编程软件</div>
-        </a>
-    
-        <a href="https://www.autodesk.com/products/netfabb/overview?plc=F360NFP&term=1-YEAR&support=ADVANCED&quantity=1" class="gallery-item">
-            <img src="https://via.placeholder.com/300x200?text=NET+FABB" alt="NET FABB 增材制造软件">
-            <div class="description">NET FABB 增材制造软件</div>
-        </a>
-    
-        <a href="https://www.autodesk.com.cn/products/moldflow/overview" class="gallery-item">
-            <img src="https://via.placeholder.com/300x200?text=MOLDFLOW" alt="MOLDFLOW 塑料注塑成型仿真软件">
-            <div class="description">MOLDFLOW 塑料注塑成型仿真软件</div>
-        </a>
-    
-        <a href="#" class="gallery-item">
-            <img src="https://via.placeholder.com/300x200?text=PartMaker" alt="PartMaker 瑞士型精密车床编程软件">
-            <div class="description">PartMaker 瑞士型精密车床编程软件</div>
-        </a>
-    
-        <a href="https://www.autodesk.com.cn/products/cfd/subscribe" class="gallery-item">
-            <img src="https://via.placeholder.com/300x200?text=CFD" alt="CFD 计算流体力学仿真软件">
-            <div class="description">CFD 计算流体力学仿真软件</div>
-        </a>
-    
+        <h2>Autodesk 制造资源导航</h2>
+        <ul>
+            <li><a href="../single-project - 1.html">PowerMILL 高速与 5 轴加工</a></li>
+            <li><a href="https://www.autodesk.com.cn/products/powershape/overview" target="_blank" rel="noopener noreferrer">PowerSHAPE 复杂模型制造准备</a></li>
+            <li><a href="https://www.autodesk.com.cn/products/powerinspect/overview" target="_blank" rel="noopener noreferrer">PowerINSPECT 多设备三维检测</a></li>
+            <li><a href="https://www.autodesk.com.cn/products/fusion-360/overview" target="_blank" rel="noopener noreferrer">Fusion 集成 CAD / CAM / CAE</a></li>
+            <li><a href="https://www.autodesk.com.cn/products/featurecam/overview" target="_blank" rel="noopener noreferrer">FeatureCAM 自动化数控编程</a></li>
+            <li><a href="https://www.autodesk.com/products/netfabb/overview" target="_blank" rel="noopener noreferrer">Netfabb 工业级增材制造</a></li>
+            <li><a href="https://www.autodesk.com.cn/products/moldflow/overview" target="_blank" rel="noopener noreferrer">Moldflow 塑料注塑成型仿真</a></li>
+            <li><a href="https://www.autodesk.com.cn/products/cfd/overview" target="_blank" rel="noopener noreferrer">Autodesk CFD 计算流体力学仿真</a></li>
+            <li><a href="../contact.html">定制课程与企业内训咨询</a></li>
+        </ul>
+
+        <div class="back-home">
+            <a href="../index.html">← 返回官网首页</a>
         </div>
-    </div>
+    </aside>
+
+    <main class="main-content">
+        <section class="hero-banner">
+            <img src="../images/Autodesk_University_2018_4437.jpg" alt="Autodesk 制造软件培训课程">
+            <div class="hero-text">
+                <h1>工业软件培训课程与教学资源导航</h1>
+                <p>烟台市禧辰软件有限公司面向制造业企业工程师与职业院校师生，提供 Autodesk 制造软件体系化培训、安装调试指导及全国职业技能大赛工艺支持。</p>
+                <div class="hero-actions">
+                    <a href="../single-project - video.html">观看 PowerMILL 安装视频</a>
+                    <a href="../contact.html" class="secondary">预约培训与课程资料</a>
+                </div>
+            </div>
+        </section>
+
+        <h2 class="section-heading">核心软件与课程资源</h2>
+        <div class="gallery">
+            <a href="../single-project - 1.html" class="gallery-item">
+                <div class="card-thumb logo-bg">
+                    <img src="../images/powermill-no-year-lockup-one-line-screen.png" alt="PowerMILL">
+                </div>
+                <div class="card-body">
+                    <div class="card-title">Autodesk PowerMILL</div>
+                    <p class="description">专业高速加工、5 轴联动与工业机器人离线编程软件，涵盖 Vortex 旋风铣与增减材策略。</p>
+                    <span class="card-tag">查看站内专题 →</span>
+                </div>
+            </a>
+
+            <a href="../single-project - video.html" class="gallery-item">
+                <div class="card-thumb">
+                    <img src="../images/portfolio-img1.jpg" alt="PowerMILL 安装视频教程">
+                </div>
+                <div class="card-body">
+                    <div class="card-title">PowerMILL 安装视频教程</div>
+                    <p class="description">由 Autodesk 专业化认证工程师录制，详解安装步骤与常见环境报错排查。</p>
+                    <span class="card-tag">立即在线观看 →</span>
+                </div>
+            </a>
+
+            <a href="https://www.autodesk.com.cn/products/powershape/overview" target="_blank" rel="noopener noreferrer" class="gallery-item">
+                <div class="card-thumb logo-bg">
+                    <img src="../images/powershape-no-year-lockup-one-line-screen.png" alt="PowerSHAPE">
+                </div>
+                <div class="card-body">
+                    <div class="card-title">Autodesk PowerSHAPE</div>
+                    <p class="description">面向复杂零件、模具电极设计与加工前曲面修复的制造建模 CAD 软件。</p>
+                    <span class="card-tag">访问官方资源 ↗</span>
+                </div>
+            </a>
+
+            <a href="https://www.autodesk.com.cn/products/powerinspect/overview" target="_blank" rel="noopener noreferrer" class="gallery-item">
+                <div class="card-thumb logo-bg">
+                    <img src="../images/powerinspect-no-year-lockup-one-line-screen.png" alt="PowerINSPECT">
+                </div>
+                <div class="card-body">
+                    <div class="card-title">Autodesk PowerINSPECT</div>
+                    <p class="description">支持多种测量硬件与机床在机测头的三维检测与质量比对软件。</p>
+                    <span class="card-tag">访问官方资源 ↗</span>
+                </div>
+            </a>
+
+            <a href="https://www.autodesk.com.cn/products/featurecam/overview" target="_blank" rel="noopener noreferrer" class="gallery-item">
+                <div class="card-thumb logo-bg">
+                    <img src="../images/featurecam-no-year-lockup-one-line-screen.png" alt="FeatureCAM">
+                </div>
+                <div class="card-body">
+                    <div class="card-title">Autodesk FeatureCAM</div>
+                    <p class="description">基于特征识别的自动化数控编程软件，提升车削、铣削及车铣复合编程效率。</p>
+                    <span class="card-tag">访问官方资源 ↗</span>
+                </div>
+            </a>
+
+            <a href="https://www.autodesk.com/products/netfabb/overview" target="_blank" rel="noopener noreferrer" class="gallery-item">
+                <div class="card-thumb logo-bg">
+                    <img src="../images/netfabb-no-year-lockup-one-line-screen.png" alt="Netfabb">
+                </div>
+                <div class="card-body">
+                    <div class="card-title">Autodesk Netfabb</div>
+                    <p class="description">面向工业级 3D 打印的模型修复、轻量化晶格设计与金属增材仿真软件。</p>
+                    <span class="card-tag">访问官方资源 ↗</span>
+                </div>
+            </a>
+
+            <a href="https://www.autodesk.com.cn/products/moldflow/overview" target="_blank" rel="noopener noreferrer" class="gallery-item">
+                <div class="card-thumb logo-bg">
+                    <img src="../images/moldflow-no-year-lockup-one-line-screen.png" alt="Moldflow">
+                </div>
+                <div class="card-body">
+                    <div class="card-title">Autodesk Moldflow</div>
+                    <p class="description">专业塑料注塑成型仿真分析软件，帮助优化模具浇口、冷却与翘曲变形控制。</p>
+                    <span class="card-tag">访问官方资源 ↗</span>
+                </div>
+            </a>
+
+            <a href="https://www.autodesk.com.cn/products/fusion-360/overview" target="_blank" rel="noopener noreferrer" class="gallery-item">
+                <div class="card-thumb">
+                    <img src="../images/portfolio-img6.jpg" alt="Autodesk Fusion">
+                </div>
+                <div class="card-body">
+                    <div class="card-title">Autodesk Fusion</div>
+                    <p class="description">云端协同的一体化 CAD、CAM、CAE 与 PCB 设计制造平台，适合现代产品开发与教学。</p>
+                    <span class="card-tag">访问官方资源 ↗</span>
+                </div>
+            </a>
+
+            <a href="../contact.html" class="gallery-item">
+                <div class="card-thumb">
+                    <img src="../images/about-image.jpg" alt="院校与企业定制培训">
+                </div>
+                <div class="card-body">
+                    <div class="card-title">企业内训 &amp; 技能大赛指导</div>
+                    <p class="description">提供多轴编程定制课程、机床后处理开发、走心机/复合加工方案及大赛现场技术支持。</p>
+                    <span class="card-tag">联系技术团队 →</span>
+                </div>
+            </a>
+        </div>
+
+        <footer class="page-footer">
+            <div>© 烟台市禧辰软件有限公司 | <a href="../index.html">www.cadcamcae.cn</a></div>
+            <div>咨询电话：<a href="tel:+8613053551586">(+86) 13053551586</a> · 邮箱：<a href="mailto:qiang.pan@cadcamcae.cn">qiang.pan@cadcamcae.cn</a></div>
+        </footer>
+    </main>
 </body>
 </html>

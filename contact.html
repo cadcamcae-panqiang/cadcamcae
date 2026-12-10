@@ -1,50 +1,45 @@
-
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
 
 <meta charset="UTF-8">
 <meta http-equiv="X-UA-Compatible" content="IE=Edge">
-<meta name="description" content="联系烟台市禧辰软件有限公司，咨询工业软件、离线编程、技术培训与相关项目服务。">
-<meta name="keywords" content="">
-<meta name="author" content="">
+<meta name="description" content="联系烟台市禧辰软件有限公司，咨询 Autodesk 工业软件、工业机器人离线编程、Xconey MES/DNC、KDFT 刀具与技术培训服务。">
+<meta name="keywords" content="联系禧辰软件,烟台禧辰软件电话,工业软件咨询,PowerMILL培训咨询">
+<meta name="author" content="烟台市禧辰软件有限公司">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
 
-<title>联系-cadcamcae.cn</title>
+<title>联系我们 - 烟台市禧辰软件有限公司 | cadcamcae.cn</title>
+
+<link rel="icon" href="images/XC-ico.ico" type="image/x-icon">
+<link rel="shortcut icon" href="images/XC-ico.ico" type="image/x-icon">
 
 <link rel="stylesheet" href="css/bootstrap.min.css">
 <link rel="stylesheet" href="css/font-awesome.min.css">
-
-<!-- Main css -->
 <link rel="stylesheet" href="css/style.css">
-<link href="https://fonts.googleapis.com/css?family=Work+Sans:300,400,700" rel="stylesheet">
-
-<!-- 加载 jQuery -->
-<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
 
 </head>
 <body>
 
 <!-- PRE LOADER -->
-
 <div class="preloader">
      <div class="sk-spinner sk-spinner-wordpress">
           <span class="sk-inner-circle"></span>
      </div>
 </div>
 
-<!-- Navigation section  -->
-
+<!-- Navigation section -->
 <div class="navbar navbar-default navbar-static-top" role="navigation">
      <div class="container">
-
           <div class="navbar-header">
-               <button class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
+               <button class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse" aria-label="展开导航菜单">
                     <span class="icon icon-bar"></span>
                     <span class="icon icon-bar"></span>
                     <span class="icon icon-bar"></span>
                </button>
-                    <img src="images/XC-logo.jpg" class="img-responsive" alt="About">
+               <a class="navbar-brand" href="index.html" title="烟台市禧辰软件有限公司首页">
+                    <img src="images/XC-logo.jpg" class="img-responsive" alt="烟台市禧辰软件有限公司">
+               </a>
           </div>
           <div class="collapse navbar-collapse">
                <ul class="nav navbar-nav navbar-right">
@@ -54,51 +49,66 @@
                     <li class="active"><a href="contact.html">联系</a></li>
                </ul>
           </div>
-
-  </div>
+     </div>
 </div>
 
-
 <!-- Contact Section -->
-
 <section id="contact">
      <div class="container">
           <div class="row">
 
                <div class="col-md-offset-1 col-md-10 col-sm-12">
                     <div class="section-title">
-                         <h3>联系</h3>
-                         <p>您的建议和想法可以给我们发送邮件</p>
+                         <h3>联系我们</h3>
+                         <p>欢迎咨询工业软件采购、机器人离线编程、Xconey MES/DNC、KDFT 刀具及技能大赛培训服务</p>
                     </div>
 
                     <!-- Form Start -->
-                    <form id="contactForm" action="mailto:qiang.pan@cadcamcae.cn" method="post" enctype="text/plain">
+                    <form id="contactForm">
                          <div class="col-md-6 col-sm-6">
-                             <input type="text" class="form-control" name="name" placeholder="姓名" required>
+                              <input type="text" class="form-control" id="contactName" name="name" placeholder="您的姓名 *" required>
                          </div>
                          <div class="col-md-6 col-sm-6">
-                             <input type="text" class="form-control" name="title" placeholder="称谓：" required>
+                              <input type="text" class="form-control" id="contactOrg" name="title" placeholder="单位 / 称谓 *" required>
                          </div>
                          <div class="col-md-6 col-sm-6">
-                             <input type="text" class="form-control" name="phone" placeholder="电话：" required>
+                              <input type="text" class="form-control" id="contactPhone" name="phone" placeholder="联系电话 *" required>
                          </div>
                          <div class="col-md-6 col-sm-6">
-                             <input type="email" class="form-control" name="mailbox" placeholder="邮箱：" required>
+                              <input type="email" class="form-control" id="contactEmail" name="mailbox" placeholder="联系邮箱 *" required>
                          </div>
                          <div class="col-md-12 col-sm-12">
-                             <textarea class="form-control" rows="5" name="message" placeholder="项目详细信息" required></textarea>
+                              <textarea class="form-control" rows="5" id="contactMessage" name="message" placeholder="请简述您的项目需求、软件型号或培训咨询内容 *" required></textarea>
                          </div>
-                         <div class="col-md-2 col-sm-3">
-                             <input type="submit" class="form-control" value="发送">
+                         <div class="col-md-3 col-sm-4">
+                              <input type="submit" class="form-control" value="生成邮件并发送">
                          </div>
                     </form>
                     <!-- Form End -->
-                     
-                    <!-- Success Message -->
-                    <div id="successMessage" style="display:none; color: green; margin-top: 20px;">
-                        提交成功！谢谢您的联系。
+
+                    <div class="clearfix"></div>
+
+                    <!-- 清晰真实的静态发送反馈 -->
+                    <div id="contactFeedback" class="contact-feedback">
+                         <p><strong>已为您生成咨询邮件，并尝试调用本机邮件客户端发送至 qiang.pan@cadcamcae.cn。</strong></p>
+                         <p>如果您的设备未安装或未配置邮件客户端，请点击下方按钮复制内容，通过微信、QQ、网页邮箱或直接致电联系我们：</p>
+                         <button type="button" id="copyFormContentBtn" class="btn btn-default btn-sm">复制刚才填写的内容</button>
+                         <span id="copyFormToast" class="copy-toast"></span>
                     </div>
-                     
+
+                    <div class="contact-direct-box">
+                         <h4>直接联系方式</h4>
+                         <p>电话：<a href="tel:+8613053551586">(+86) 13053551586</a>（潘经理）</p>
+                         <p>邮箱：<a href="mailto:qiang.pan@cadcamcae.cn">qiang.pan@cadcamcae.cn</a></p>
+                         <p>地址：山东省烟台市经济技术开发区珠江路32号（邮编：264006）</p>
+                         <div>
+                              <button type="button" id="copyEmailBtn" class="btn btn-default">复制邮箱地址</button>
+                              <a href="tel:+8613053551586" class="btn btn-default">拨打电话咨询</a>
+                              <a href="https://uri.amap.com/search?keyword=%E7%83%9F%E5%8F%B0%E5%B8%82%E7%A6%A7%E8%BE%B0%E8%BD%AF%E4%BB%B6%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&city=%E7%83%9F%E5%8F%B0&view=map" target="_blank" rel="noopener noreferrer" class="btn btn-default">查看高德地图</a>
+                              <span id="copyEmailToast" class="copy-toast"></span>
+                         </div>
+                    </div>
+
                </div>
 
           </div>
@@ -106,24 +116,24 @@
 </section>
 
 <!-- Footer Section -->
-
 <footer>
      <div class="container">
           <div class="row">
 
                <div class="col-md-3 col-sm-3">
-				    <ul class="social-icon">
-                    <li><a  href="https://uri.amap.com/search?keyword=%E7%83%9F%E5%8F%B0%E5%B8%82%E7%A6%A7%E8%BE%B0%E8%BD%AF%E4%BB%B6%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&city=%E7%83%9F%E5%8F%B0&view=map" target="_blank" class="fa fa-map-marker"></a></li>
-				    </ul>
+                    <ul class="social-icon">
+                         <li><a href="https://uri.amap.com/search?keyword=%E7%83%9F%E5%8F%B0%E5%B8%82%E7%A6%A7%E8%BE%B0%E8%BD%AF%E4%BB%B6%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&city=%E7%83%9F%E5%8F%B0&view=map" target="_blank" rel="noopener noreferrer" class="fa fa-map-marker" title="在高德地图中查看公司位置" aria-label="在高德地图中查看公司位置"></a></li>
+                    </ul>
                </div>
 
                <div class="col-md-4 col-sm-4">
- <p>&nbsp;&nbsp;Yantai Xichen Software Co., Ltd. 32 Zhujiang&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Road, Shandong, China Post Code: 264006</p>
+                    <p>烟台市经济技术开发区珠江路32号（邮编：264006）</p>
+                    <p>Yantai Xichen Software Co., Ltd. 32 Zhujiang Road, Yantai, Shandong, China</p>
                </div>
 
-               <div class="col-md-offset-1 col-md-4 col-sm-offset-1 col-sm-3">
+               <div class="col-md-offset-1 col-md-4 col-sm-offset-1 col-sm-4">
                     <p><a href="mailto:qiang.pan@cadcamcae.cn">qiang.pan@cadcamcae.cn</a></p>
-                    <p>(+86) 13053551586</p>
+                    <p><a href="tel:+8613053551586">(+86) 13053551586</a></p>
                </div>
 
                <div class="clearfix col-md-12 col-sm-12">
@@ -132,37 +142,103 @@
 
                <div class="col-md-6 col-sm-6">
                     <div class="footer-copyright">
-                      <p>© 版权所有 www.cadcamcae.cn&nbsp; &nbsp;烟台市禧辰软件有限公司&nbsp; &nbsp;&nbsp;</p>
-                         <p>Autodesk 专业化经销商&nbsp; &nbsp; &nbsp;Adobe 签约经销商&nbsp; &nbsp; KDFT 专业数控刀具&nbsp;<a href="https://www.webmoban.net" target="_blank" title="网站模板">&nbsp;</a> <a href="https://www.webmoban.net" title="网页模板" target="_blank">&nbsp;</a></p>
+                         <p>© 版权所有 www.cadcamcae.cn | 烟台市禧辰软件有限公司</p>
+                         <p>Autodesk 专业化经销商 · Adobe 签约经销商 · KDFT 专业数控刀具</p>
                     </div>
                </div>
 
                <div class="col-md-6 col-sm-6">
                     <ul class="social-icon">
-                         <li><a href="https://mp.weixin.qq.com/s/Dv9Tuz3MCvZYtRwFvX5oTg" target="_blank" class="fa fa-weixin"></a></li>
-                         <li><a href="https://jq.qq.com/?_wv=1027&k=EpB1VtRv" target="_blank" class="fa fa-qq"></a></li>
-                         <li><a href="https://weibo.com/u/1403191583" target="_blank" class="fa fa-weibo"></a></li>
+                         <li><a href="https://mp.weixin.qq.com/s/Dv9Tuz3MCvZYtRwFvX5oTg" target="_blank" rel="noopener noreferrer" class="fa fa-weixin" title="微信公众号" aria-label="微信公众号"></a></li>
+                         <li><a href="https://jq.qq.com/?_wv=1027&k=EpB1VtRv" target="_blank" rel="noopener noreferrer" class="fa fa-qq" title="QQ交流群" aria-label="QQ交流群"></a></li>
+                         <li><a href="https://weibo.com/u/1403191583" target="_blank" rel="noopener noreferrer" class="fa fa-weibo" title="官方微博" aria-label="官方微博"></a></li>
                     </ul>
                </div>
-               
+
           </div>
      </div>
 </footer>
 
-
 <!-- SCRIPTS -->
-
 <script src="js/jquery.js"></script>
 <script src="js/bootstrap.min.js"></script>
 <script src="js/custom.js"></script>
 
-<!-- Open the user's email client because GitHub Pages cannot run server-side form handlers. -->
 <script>
-    $(document).ready(function() {
-        $('#contactForm').on('submit', function(event) {
-            $('#successMessage').show();
-        });
-    });
+(function () {
+     var lastSummary = '';
+
+     function copyText(text, toastEl) {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+               navigator.clipboard.writeText(text).then(function () {
+                    toastEl.textContent = '已复制到剪贴板';
+               }, function () {
+                    fallbackCopy(text, toastEl);
+               });
+          } else {
+               fallbackCopy(text, toastEl);
+          }
+     }
+
+     function fallbackCopy(text, toastEl) {
+          var ta = document.createElement('textarea');
+          ta.value = text;
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          try {
+               document.execCommand('copy');
+               toastEl.textContent = '已复制到剪贴板';
+          } catch (e) {
+               toastEl.textContent = '请手动复制：qiang.pan@cadcamcae.cn';
+          }
+          document.body.removeChild(ta);
+     }
+
+     var form = document.getElementById('contactForm');
+     var feedback = document.getElementById('contactFeedback');
+     var copyFormBtn = document.getElementById('copyFormContentBtn');
+     var copyFormToast = document.getElementById('copyFormToast');
+     var copyEmailBtn = document.getElementById('copyEmailBtn');
+     var copyEmailToast = document.getElementById('copyEmailToast');
+
+     form.addEventListener('submit', function (event) {
+          event.preventDefault();
+          var name = document.getElementById('contactName').value.trim();
+          var org = document.getElementById('contactOrg').value.trim();
+          var phone = document.getElementById('contactPhone').value.trim();
+          var email = document.getElementById('contactEmail').value.trim();
+          var msg = document.getElementById('contactMessage').value.trim();
+
+          var subject = '官网业务咨询 - ' + name + (org ? '（' + org + '）' : '');
+          lastSummary = [
+               '姓名：' + name,
+               '单位/称谓：' + org,
+               '电话：' + phone,
+               '邮箱：' + email,
+               '咨询内容：',
+               msg
+          ].join('\n');
+
+          feedback.style.display = 'block';
+          copyFormToast.textContent = '';
+
+          var mailtoUrl = 'mailto:qiang.pan@cadcamcae.cn?subject=' +
+               encodeURIComponent(subject) + '&body=' + encodeURIComponent(lastSummary);
+          window.location.href = mailtoUrl;
+     });
+
+     copyFormBtn.addEventListener('click', function () {
+          if (lastSummary) {
+               copyText(lastSummary, copyFormToast);
+          }
+     });
+
+     copyEmailBtn.addEventListener('click', function () {
+          copyText('qiang.pan@cadcamcae.cn', copyEmailToast);
+     });
+})();
 </script>
 
 </body>
