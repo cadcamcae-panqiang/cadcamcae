@@ -4,8 +4,8 @@
 
 <meta charset="UTF-8">
 <meta http-equiv="X-UA-Compatible" content="IE=Edge">
-<meta name="description" content="联系烟台市禧辰软件有限公司，咨询 Autodesk 工业软件、工业机器人离线编程、Xconey MES/DNC、KDFT 刀具与技术培训服务。">
-<meta name="keywords" content="联系禧辰软件,烟台禧辰软件电话,工业软件咨询,PowerMILL培训咨询">
+<meta name="description" content="联系烟台市禧辰软件有限公司，免费咨询 Autodesk 工业软件选型、工业机器人离线编程、自研 Xconey DNC-MES 演示、KDFT 专业刀具与职业技能大赛技术支持。">
+<meta name="keywords" content="联系烟台市禧辰软件,工业软件咨询,PowerMILL报价培训,Xconey MES演示,KDFT刀具采购">
 <meta name="author" content="烟台市禧辰软件有限公司">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
 
@@ -58,9 +58,16 @@
           <div class="row">
 
                <div class="col-md-offset-1 col-md-10 col-sm-12">
-                    <div class="section-title">
-                         <h3>联系我们</h3>
-                         <p>欢迎咨询工业软件采购、机器人离线编程、Xconey MES/DNC、KDFT 刀具及技能大赛培训服务</p>
+                    <div class="section-title" style="padding-bottom: 36px;">
+                         <h3>联系技术顾问</h3>
+                         <h2>欢迎预约方案交流、产品演示与定制报价</h2>
+                         <ul class="contact-scope-list">
+                              <li>Autodesk 制造软件选型与授权</li>
+                              <li>多轴 / 工业机器人离线编程与后处理</li>
+                              <li>Xconey DNC-MES 系统演示与部署</li>
+                              <li>KDFT 专业与竞赛刀具配刀</li>
+                              <li>院校实训室建设与技能大赛支持</li>
+                         </ul>
                     </div>
 
                     <!-- Form Start -->
@@ -69,42 +76,51 @@
                               <input type="text" class="form-control" id="contactName" name="name" placeholder="您的姓名 *" required>
                          </div>
                          <div class="col-md-6 col-sm-6">
-                              <input type="text" class="form-control" id="contactOrg" name="title" placeholder="单位 / 称谓 *" required>
+                              <input type="text" class="form-control" id="contactOrg" name="title" placeholder="企业或院校名称 *" required>
                          </div>
                          <div class="col-md-6 col-sm-6">
-                              <input type="text" class="form-control" id="contactPhone" name="phone" placeholder="联系电话 *" required>
+                              <input type="text" class="form-control" id="contactPhone" name="phone" placeholder="联系电话 / 微信 *" required>
                          </div>
                          <div class="col-md-6 col-sm-6">
                               <input type="email" class="form-control" id="contactEmail" name="mailbox" placeholder="联系邮箱 *" required>
                          </div>
                          <div class="col-md-12 col-sm-12">
-                              <textarea class="form-control" rows="5" id="contactMessage" name="message" placeholder="请简述您的项目需求、软件型号或培训咨询内容 *" required></textarea>
+                              <select class="form-control" id="contactTopic" name="topic">
+                                   <option value="Autodesk 制造软件采购与培训">咨询方向：Autodesk 制造软件采购与培训</option>
+                                   <option value="工业机器人离线编程与增减材制造">咨询方向：工业机器人离线编程与增减材制造</option>
+                                   <option value="自研 Xconey DNC-MES 车间联网系统">咨询方向：自研 Xconey DNC-MES 车间联网系统</option>
+                                   <option value="KDFT 专业数控刀具与竞赛刀具">咨询方向：KDFT 专业数控刀具与竞赛刀具</option>
+                                   <option value="职业院校实训室与技能大赛技术支持">咨询方向：职业院校实训室与技能大赛技术支持</option>
+                                   <option value="其他技术合作咨询">咨询方向：其他技术合作咨询</option>
+                              </select>
+                         </div>
+                         <div class="col-md-12 col-sm-12">
+                              <textarea class="form-control" rows="5" id="contactMessage" name="message" placeholder="请简述您的机床/机器人型号、软件需求、备赛赛项或希望了解的具体问题 *" required></textarea>
                          </div>
                          <div class="col-md-3 col-sm-4">
-                              <input type="submit" class="form-control" value="生成邮件并发送">
+                              <input type="submit" class="form-control" value="生成咨询邮件">
                          </div>
                     </form>
                     <!-- Form End -->
 
                     <div class="clearfix"></div>
 
-                    <!-- 清晰真实的静态发送反馈 -->
                     <div id="contactFeedback" class="contact-feedback">
-                         <p><strong>已为您生成咨询邮件，并尝试调用本机邮件客户端发送至 qiang.pan@cadcamcae.cn。</strong></p>
-                         <p>如果您的设备未安装或未配置邮件客户端，请点击下方按钮复制内容，通过微信、QQ、网页邮箱或直接致电联系我们：</p>
+                         <p><strong>已为您整理好咨询信息，并尝试打开本机邮件客户端发送至 qiang.pan@cadcamcae.cn。</strong></p>
+                         <p>如果您的手机或电脑未配置邮件客户端，点击下方按钮即可一键复制刚才填写的内容，直接通过微信、QQ、网页邮箱发送或致电联系我们：</p>
                          <button type="button" id="copyFormContentBtn" class="btn btn-default btn-sm">复制刚才填写的内容</button>
                          <span id="copyFormToast" class="copy-toast"></span>
                     </div>
 
                     <div class="contact-direct-box">
-                         <h4>直接联系方式</h4>
-                         <p>电话：<a href="tel:+8613053551586">(+86) 13053551586</a>（潘经理）</p>
-                         <p>邮箱：<a href="mailto:qiang.pan@cadcamcae.cn">qiang.pan@cadcamcae.cn</a></p>
-                         <p>地址：山东省烟台市经济技术开发区珠江路32号（邮编：264006）</p>
+                         <h4>直接联系烟台市禧辰软件有限公司</h4>
+                         <p><strong>业务与技术热线：</strong><a href="tel:+8613053551586">(+86) 13053551586</a>（潘经理）</p>
+                         <p><strong>官方邮箱：</strong><a href="mailto:qiang.pan@cadcamcae.cn">qiang.pan@cadcamcae.cn</a></p>
+                         <p><strong>公司地址：</strong>山东省烟台市经济技术开发区珠江路32号（邮编：264006）</p>
                          <div>
                               <button type="button" id="copyEmailBtn" class="btn btn-default">复制邮箱地址</button>
-                              <a href="tel:+8613053551586" class="btn btn-default">拨打电话咨询</a>
-                              <a href="https://uri.amap.com/search?keyword=%E7%83%9F%E5%8F%B0%E5%B8%82%E7%A6%A7%E8%BE%B0%E8%BD%AF%E4%BB%B6%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&city=%E7%83%9F%E5%8F%B0&view=map" target="_blank" rel="noopener noreferrer" class="btn btn-default">查看高德地图</a>
+                              <a href="tel:+8613053551586" class="btn btn-default">一键拨打电话</a>
+                              <a href="https://uri.amap.com/search?keyword=%E7%83%9F%E5%8F%B0%E5%B8%82%E7%A6%A7%E8%BE%B0%E8%BD%AF%E4%BB%B6%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&city=%E7%83%9F%E5%8F%B0&view=map" target="_blank" rel="noopener noreferrer" class="btn btn-default">高德地图导航</a>
                               <span id="copyEmailToast" class="copy-toast"></span>
                          </div>
                     </div>
@@ -143,7 +159,7 @@
                <div class="col-md-6 col-sm-6">
                     <div class="footer-copyright">
                          <p>© 版权所有 www.cadcamcae.cn | 烟台市禧辰软件有限公司</p>
-                         <p>Autodesk 专业化经销商 · Adobe 签约经销商 · KDFT 专业数控刀具</p>
+                         <p>Autodesk 专业化经销商 · 自研 Xconey DNC-MES · KDFT 专业数控刀具</p>
                     </div>
                </div>
 
@@ -209,15 +225,17 @@
           var org = document.getElementById('contactOrg').value.trim();
           var phone = document.getElementById('contactPhone').value.trim();
           var email = document.getElementById('contactEmail').value.trim();
+          var topic = document.getElementById('contactTopic').value;
           var msg = document.getElementById('contactMessage').value.trim();
 
-          var subject = '官网业务咨询 - ' + name + (org ? '（' + org + '）' : '');
+          var subject = '官网咨询【' + topic + '】- ' + name + (org ? '（' + org + '）' : '');
           lastSummary = [
+               '咨询方向：' + topic,
                '姓名：' + name,
-               '单位/称谓：' + org,
-               '电话：' + phone,
+               '单位：' + org,
+               '电话/微信：' + phone,
                '邮箱：' + email,
-               '咨询内容：',
+               '详细需求：',
                msg
           ].join('\n');
 
